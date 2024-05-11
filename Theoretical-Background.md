@@ -1,4 +1,3 @@
-# Background
 
 This program attempts to solve the boundary value isothermal wind problem with an additional force term. The momentum equation for a steady-state radial wind is given by:
 
