@@ -1,1 +1,0 @@
-This module provides constants and parameter definitions for the rest of the code.
