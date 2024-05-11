@@ -1,1 +1,1 @@
-This wiki provides details about each module of the code, as well as theoretical background and methods, how to use the makefile and input namelists, and plotting.
+This wiki provides details about each module of the code, as well as theoretical background and methods, how to use the makefile and input namelists, how to test the code, and plotting.
