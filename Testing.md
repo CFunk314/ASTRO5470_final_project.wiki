@@ -1,4 +1,4 @@
-The code comes with three code tests and a shell script to run all three. Each code test runs the code given an input namelist, such as `input_test1.nml`, and stores outputs. The outputs are tested by the `tests.py` script which takes input command line argument `-t` and a numer 1,2, or 3 for which test to run. 
+The code comes with three code tests and a shell script to run all three. Each code test runs the code given an input namelist, such as `input_test1.nml`, and stores outputs. The outputs are tested by the `tests.py` script which takes input command line argument `-t` and a numbered 1,2, or 3 for which test to run. 
 
 ## Test 1
 This tests the ability of the code to find the Parker sonic point given an input with no force. This is a simple test of the rootfinding algorithm to find a correct root. The Parker point should be located at $GM/2c_s^2$. After running the input file, we can test the output using the command:
