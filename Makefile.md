@@ -1,0 +1,1 @@
+The makefile provides a quick way to compile the code and clean the directory. To compile the code, simply type `make` in the terminal within the code directory. The compiler will produce an executable file venerably named `a.out` which can be run via `./a.out`. The directory can also be cleaned using `make clean`, which will remove all object files and `a.out`.
